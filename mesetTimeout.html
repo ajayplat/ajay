@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<h1> My using Set Timeout</h1>
+<button id="a">🌙Dark</button>
+<h2 id="mytext" > ❌My Webside❌ </h2>
+<style>
+    #a
+    {
+        background: linear-gradient(135deg, #38bdf8, #0284c7);
+        padding:10px;
+        width:110px;
+        border-radius:50px;
+        color:white;
+        font-size:20px;
+        font-family:arial black;
+        margin-left:90%;
+        margin-top:10px;
+
+
+    }
+    #mytext
+    {
+        font-family: Arial black;
+        font-size: 60px;
+        text-align: center;
+        margin-top: 100px;
+    }
+    h1
+    {
+        text-align: center;
+         color: red;
+        font-family: Arial black;
+        font-size: 50px;
+        margin-top: 10px;
+        background:green;
+        border-radius: 20px;
+        margin: 0px;
+
+
+
+    }
+    body
+    {margin: 2px;}
+
+</style>
+<body>
+    <script>
+        var c = 1
+        //UDF
+        //Recursive Function:- when function call itsalf
+        var myfun = document.getElementById("mytext")
+        var mybtn = document.getElementById("a")
+        var a = 1
+        mybtn.onclick = function()
+        {
+            if (a==1)
+        {
+            a=a+1
+            document.body.style.background="black";
+            document.body.style.color="white";
+            mybtn.innerHTML="☀️Light"
+
+        }
+
+        else
+        {
+            a=1
+            document.body.style.background="white";
+            document.body.style.color="black";
+            mybtn.innerHTML="🌙Dark"
+        }
+        }
+        function ch()
+        {
+            //document.title=c
+            c++
+            if (t.style.opacity=="0.99")
+            {
+              t.style.opacity="0.20"  
+            }
+            else
+            {
+                t.style.opacity="0.99"
+            }
+
+        
+
+            setTimeout("ch()",1000)
+           
+        }
+        ch()
+        
+
+
+      
+
+
+        document.title = "Set Timeout"
+    </script>
+    
+</body>
+</html>
